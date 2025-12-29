@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Guna Portfolio</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- RADIO BUTTONS (IMPORTANT – TOP LEVEL) -->
+<input type="radio" name="tab" id="tab-home" checked>
+<input type="radio" name="tab" id="tab-about">
+<input type="radio" name="tab" id="tab-skills">
+<input type="radio" name="tab" id="tab-projects">
+<input type="radio" name="tab" id="tab-contact">
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">GUNA</h2>
+
+        <label for="tab-home"><i class="fas fa-house"></i> Home</label>
+        <label for="tab-about"><i class="fas fa-user"></i> About</label>
+        <label for="tab-skills"><i class="fas fa-chart-bar"></i> Skills</label>
+        <label for="tab-projects"><i class="fas fa-folder"></i> Projects</label>
+        <label for="tab-contact"><i class="fas fa-envelope"></i> Contact</label>
+    </aside>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+        <section class="tab home">
+            <img src="assets/profile.png" class="profile-img">
+            <h1 class="typing">Hi, I'm Guna 👋</h1>
+            <p class="fade">AI & Data Science Student</p>
+            <div class="circle"></div>
+        </section>
+
+        <section class="tab about">
+            <h2>About Me</h2>
+            <p>
+                Aspiring Data Analyst with strong foundation in probability,
+                statistics, MySQL and Excel.
+            </p>
+        </section>
+
+        <section class="tab skills">
+            <h2>Technical Skills</h2>
+
+            <div class="skill">
+                <span>C Programming</span>
+                <div class="bar"><div class="progress c"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>MySQL</span>
+                <div class="bar"><div class="progress mysql"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>HTML</span>
+                <div class="bar"><div class="progress html"></div></div>
+            </div>
+        </section>
+
+        <section class="tab projects">
+            <h2>Projects</h2>
+            <div class="card">
+                Student Performance Analysis using MySQL & Excel
+            </div>
+        </section>
+
+        <section class="tab contact">
+            <h2>Contact</h2>
+            <p>Email: gunamadhaiyan2101@gmail.com</p>
+            <p>GitHub: github.com/Gunam-21</p>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
